@@ -1,0 +1,350 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#16050e">
+    <title>Forever Yours ❤️ | A Special Proposal</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Effects -->
+    <div class="ambient-glow"></div>
+    <div id="petalContainer"></div>
+    <canvas id="fireworksCanvas"></canvas>
+
+    <!-- Audio -->
+    <audio id="backgroundMusic" loop preload="auto">
+        <source src="music/romantic.mp3" type="audio/mpeg">
+    </audio>
+
+    <button class="music-button" id="musicBtn">
+        ♫ <span>Play Music</span>
+    </button>
+
+    <!-- INTRO SCREEN -->
+    <section id="introScreen" class="intro-screen">
+
+        <div class="intro-content">
+
+            <div class="intro-heart">♥</div>
+
+            <p class="eyebrow">A MOMENT MADE WITH LOVE</p>
+
+            <h1>Something Beautiful<br>Awaits You</h1>
+
+            <p class="intro-description">
+                I have a little surprise for someone very special.
+            </p>
+
+            <button id="openBtn" class="gold-button">
+                Open Your Surprise <span>♥</span>
+            </button>
+
+            <p class="intro-bottom">A LITTLE WORLD OF LOVE · JUST FOR YOU</p>
+
+        </div>
+    </section>
+
+    <!-- MAIN WEBSITE -->
+    <main id="mainContent" class="hidden">
+
+        <!-- HERO -->
+        <section class="hero section-padding">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">MY FAVOURITE PERSON</p>
+
+                <h1 class="hero-title">
+                    You Are My<br>
+                    <span>Beautiful Forever</span>
+                </h1>
+
+                <div class="name-line">
+                    <span id="senderName">Tushar</span>
+                    <span class="heart">♥</span>
+                    <span id="partnerName">Subhashree</span>
+                </div>
+
+                <p id="typingMessage" class="typing-message"></p>
+
+                <a href="#memories" class="scroll-link">
+                    EXPLORE OUR LITTLE WORLD ↓
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- PHOTO CUBE -->
+        <section id="memories" class="memories section-padding">
+
+            <p class="eyebrow">A COLLECTION OF MOMENTS</p>
+
+            <h2 class="section-title">
+                Memories In <span>Motion</span>
+            </h2>
+
+            <p class="section-description">
+                Every picture has a story, and every story has you.
+            </p>
+
+            <div class="cube-stage">
+
+                <div class="photo-cube" id="photoCube">
+
+                    <div class="cube-face front">
+                        <img src="images/boy.jpg" alt="My photo">
+                        <span>ME ♥</span>
+                    </div>
+
+                    <div class="cube-face back">
+                        <img src="images/girl.jpg" alt="Her photo">
+                        <span>YOU ♥</span>
+                    </div>
+
+                    <div class="cube-face right">
+                        <img src="images/couple.jpg" alt="Couple photo">
+                        <span>US ♥</span>
+                    </div>
+
+                    <div class="cube-face left">
+                        <img src="images/memory1.jpg" alt="Memory one">
+                        <span>MEMORY 01</span>
+                    </div>
+
+                    <div class="cube-face top">
+                        <img src="images/memory2.jpg" alt="Memory two">
+                        <span>SPECIAL MOMENT</span>
+                    </div>
+
+                    <div class="cube-face bottom">
+                        <img src="images/memory3.jpg" alt="Memory three">
+                        <span>FOREVER</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="cube-controls">
+                <button id="rotateLeft" aria-label="Rotate left">←</button>
+                <button id="cubePause">Pause Rotation</button>
+                <button id="rotateRight" aria-label="Rotate right">→</button>
+            </div>
+
+        </section>
+
+        <!-- LOVE MESSAGE -->
+        <section class="love-section section-padding">
+
+            <p class="eyebrow">WORDS FROM MY HEART</p>
+
+            <h2 class="section-title">
+                A Thousand Words,<br>
+                <span>One Feeling</span>
+            </h2>
+
+            <div class="love-card">
+
+                <div class="love-card-heart">♥</div>
+
+                <p>
+                    Sometimes words are not enough to explain
+                    how special someone is.
+                </p>
+
+                <p>
+                    Your smile makes ordinary days magical.
+                    Your happiness brings happiness to my world.
+                    And every thought of you makes my heart smile.
+                </p>
+
+                <h3>In every lifetime, I would choose you.</h3>
+
+                <span class="card-signature">With all my heart ♥</span>
+
+            </div>
+
+        </section>
+
+        <!-- SECRET LETTER -->
+        <section class="letter-section section-padding">
+
+            <p class="eyebrow">A LITTLE SECRET</p>
+
+            <h2 class="section-title">
+                A Letter <span>For You</span>
+            </h2>
+
+            <p class="section-description">
+                There is something I have been wanting to tell you...
+            </p>
+
+            <button id="letterBtn" class="envelope-button">
+
+                <div class="envelope">
+
+                    <div class="envelope-back"></div>
+                    <div class="letter-paper">
+                        <span>♥</span>
+                        <p>For You</p>
+                    </div>
+                    <div class="envelope-front"></div>
+                    <div class="envelope-flap"></div>
+
+                </div>
+
+                <span class="envelope-caption">
+                    TAP TO OPEN YOUR SECRET LETTER
+                </span>
+
+            </button>
+
+            <div id="letterModal" class="letter-modal hidden">
+
+                <div class="letter-content">
+
+                    <button id="closeLetter" class="close-letter"
+                        aria-label="Close letter">×</button>
+
+                    <span class="letter-heart">♥</span>
+
+                    <p class="letter-small">MY DEAREST</p>
+
+                    <h2>To My Favourite Person</h2>
+
+                    <div id="letterText" class="letter-text"></div>
+
+                    <p class="letter-ending">
+                        Forever yours,<br>
+                        <span id="letterSender">Tushar</span> ♥
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- RING PROPOSAL -->
+        <section class="ring-section section-padding">
+
+            <p class="eyebrow">A PROMISE OF FOREVER</p>
+
+            <h2 class="section-title">
+                One Ring. <span>One Promise.</span>
+            </h2>
+
+            <div class="ring-stage">
+
+                <div class="ring-glow"></div>
+
+                <div class="ring-3d">
+
+                    <div class="ring-band"></div>
+
+                    <div class="ring-diamond">
+                        <div class="diamond-top"></div>
+                        <div class="diamond-bottom"></div>
+                    </div>
+
+                </div>
+
+                <div class="ring-shadow"></div>
+
+            </div>
+
+            <p class="ring-caption">
+                A symbol of a promise I wish to keep forever.
+            </p>
+
+        </section>
+
+        <!-- FINAL QUESTION -->
+        <section class="proposal-section section-padding">
+
+            <p class="eyebrow">THIS IS MY QUESTION</p>
+
+            <div class="proposal-heart">♥</div>
+
+            <h1>
+                Will You Be<br>
+                <span>Mine Forever?</span>
+            </h1>
+
+            <p class="proposal-description">
+                I don't promise a perfect world,
+                but I promise to make every moment
+                with you worth remembering.
+            </p>
+
+            <div class="proposal-actions">
+
+                <button id="yesBtn" class="yes-button">
+                    YES, FOREVER ♥
+                </button>
+
+                <button id="noBtn" class="no-button">
+                    Let Me Think 🙈
+                </button>
+
+            </div>
+
+            <p id="noMessage" class="no-message"></p>
+
+        </section>
+
+        <!-- SUCCESS -->
+        <section id="successSection" class="success-section hidden">
+
+            <div class="success-content">
+
+                <div class="success-heart">♥</div>
+
+                <p class="eyebrow">THE BEGINNING OF SOMETHING BEAUTIFUL</p>
+
+                <h1>You Said YES!</h1>
+
+                <h2>My Heart Is Yours Forever ❤️</h2>
+
+                <p>
+                    You just made this moment unforgettable.
+                    Here is to countless smiles, endless memories,
+                    and a beautiful journey together.
+                </p>
+
+                <div class="forever-text">
+                    Forever & Always
+                </div>
+
+                <p class="final-signature">
+                    With Love,<br>
+                    <span id="finalSender">Tushar</span>
+                </p>
+
+            </div>
+
+        </section>
+
+        <footer>
+            <p>MADE WITH ♥ AND A MILLION EMOTIONS</p>
+            <span>© FOREVER YOURS</span>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
